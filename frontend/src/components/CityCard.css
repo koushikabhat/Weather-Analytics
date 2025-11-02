@@ -1,0 +1,87 @@
+.city-card-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.city-card {
+  background: linear-gradient(145deg, #ffffff, #f4f8ff);
+  border-radius: 16px;
+  padding: 22px;
+  width: 230px;
+  height: 260px; /* 🆕 Increased height for better spacing */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(25, 118, 210, 0.1);
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* keeps text evenly spaced */
+}
+
+.city-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(25, 118, 210, 0.25);
+}
+
+.city-card h3 {
+  margin-bottom: 4px;
+  font-size: 1.1rem; /* 🔽 slightly reduced */
+  font-weight: 700;
+  color: #0b5ed7;
+  letter-spacing: 0.4px;
+}
+
+.city-card .temp {
+  font-size: 1.8rem; /* 🔽 reduced for balance */
+  font-weight: 700;
+  color: #1565c0;
+  margin: 6px 0;
+}
+
+.city-card .condition {
+  font-size: 0.95rem; /* 🔽 slightly smaller */
+  color: #444;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.city-card .extra-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem; /* 🔽 smaller text for extra info */
+  color: #333;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.city-card .extra-info span {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.favorite-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.3rem;
+  transition: transform 0.2s ease, color 0.3s ease;
+  color: black;
+}
+
+.favorite-btn:hover {
+  transform: scale(1.2);
+}
+
+.favorite-btn.active {
+  color: red;
+}

@@ -1,0 +1,157 @@
+navbar 
+
+
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1e293b; /* dark slate blue */
+    color: white;
+    padding: 15px 25px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  
+  .navbar h1 {
+    font-size: 1.6rem;
+    letter-spacing: 1px;
+    font-weight: 600;
+  }
+  
+  .navbar-search {
+    display: flex;
+    align-items: center;
+    background-color: #334155;
+    border-radius: 8px;
+    overflow: hidden;
+    width: 250px;
+    transition: all 0.3s ease;
+  }
+  
+  .navbar-search input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    padding: 8px 10px;
+  }
+  
+  .navbar-search input::placeholder {
+    color: #94a3b8;
+  }
+  
+  .navbar-search button {
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.2s;
+  }
+  
+  .navbar-search button:hover {
+    background-color: #2563eb;
+  }
+  
+  .navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .navbar-right button {
+    background-color: #3b82f6;
+    border: none;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+  }
+  
+  .navbar-right button:hover {
+    background-color: #2563eb;
+  }
+  
+ 
+
+  dashboard css
+
+
+
+  .dashboard {
+    padding: 20px;
+  }
+  
+  .dashboard-title {
+    margin-bottom: 16px;
+    font-size: 1.5rem;
+    color: #1976d2;
+    font-weight: 600;
+  }
+  
+  .city-card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+
+  dashboard latest 
+
+
+  
+  .dashboard {
+    padding: 30px;
+    text-align: center;
+  }
+  
+  .dashboard-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 10px;
+  }
+  
+  .weather-quote {
+    font-size: 1.1rem;
+    color: #475569;
+    margin-bottom: 25px;
+    transition: opacity 0.5s ease-in-out;
+    height: 24px; /* keeps layout stable */
+  }
+  
+  .city-card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 20px;
+  }
+  
+  /* Animations */
+  .fade-in {
+    animation: fadeIn 1s ease forwards;
+  }
+  
+  .slide-up {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: slideUp 0.8s ease forwards;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  @keyframes slideUp {
+    to { opacity: 1; transform: translateY(0); }
+  }
+  

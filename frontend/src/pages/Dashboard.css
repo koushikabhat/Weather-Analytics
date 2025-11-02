@@ -1,0 +1,68 @@
+.dashboard {
+  padding: 40px 20px;
+  text-align: center;
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #f8fafc, #e2e8f0);
+}
+
+.dashboard-title {
+  margin-top: 20px;
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.weather-quote {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #0f172a;
+  max-width: 800px;
+  margin: 70px auto 50px auto; /* centers and adds top space */
+  line-height: 1.5;
+  padding: 20px 30px;
+  border-left: 5px solid #3b82f6;
+  background-color: #f1f5f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: opacity 0.5s ease-in-out;
+  animation: fadeIn 1s ease forwards;
+}
+
+.city-card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+/* Animations */
+.fade-in {
+  animation: fadeIn 1s ease forwards;
+}
+
+.slide-up {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: slideUp 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

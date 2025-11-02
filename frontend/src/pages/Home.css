@@ -1,0 +1,95 @@
+.home-container {
+    height: 100vh;
+    width: 100%;
+    background: linear-gradient(to bottom right, #f8fafc, #e2e8f0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #1e3a8a; /* dark blue text */
+    flex-direction: column;
+    overflow: hidden;
+  }
+  
+  .home-content {
+    animation: fadeIn 1s ease-in-out;
+  }
+  
+  .home-title {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+    color: #1e3a8a; /* strong blue headline */
+  }
+  
+  .home-subtitle {
+    font-size: 1.2rem;
+    max-width: 650px;
+    margin: 0 auto 40px;
+    color: #334155; /* softer gray-blue for subtitle */
+    line-height: 1.6;
+    opacity: 0.9;
+  }
+  
+  .home-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .get-started-btn,
+  .google-login-btn {
+    padding: 12px 24px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+  }
+  
+  /* Blue CTA button */
+  .get-started-btn {
+    background-color: #2563eb; /* vibrant blue */
+    color: white;
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+  }
+  
+  .get-started-btn:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+  }
+  
+  /* Google button - neutral but fits light theme */
+  .google-login-btn {
+    background: #ffffff;
+    color: #1e3a8a;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #cbd5e1;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .google-login-btn img {
+    width: 20px;
+    height: 20px;
+  }
+  
+  .google-login-btn:hover {
+    background: #f1f5f9;
+    transform: scale(1.05);
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
